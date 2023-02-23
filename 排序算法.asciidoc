@@ -1,6 +1,6 @@
 1.冒泡排序
 
-
+"""
 class Solution:
     def bubbleSort(self, arr):
         # 第 i 趟排序
@@ -15,3 +15,4 @@ class Solution:
 
     def sortArray(self, nums: List[int]) -> List[int]:
         return self.bubbleSort(nums)
+"""
